@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dice Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <h1>🎲 Dice Game</h1>
+
+        <div class="dice-area">
+            <div class="dice-box">
+                <p>Player</p>
+                <div id="playerDice" class="dice">-</div>
+            </div>
+
+            <div class="dice-box">
+                <p>Computer</p>
+                <div id="computerDice" class="dice">-</div>
+            </div>
+        </div>
+
+        <button onclick="playDiceGame()">Roll Dice</button>
+
+        <h2 id="result">Click "Roll Dice"</h2>
+    </div>
+
+    <script src="dicegame.js"></script>
+</body>
+
+</html>
